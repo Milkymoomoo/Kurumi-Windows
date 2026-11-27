@@ -1,0 +1,10 @@
+Kurumi for Windows (Rust edition)
+
+This program is a Rust rewrite of Kurumi, originally written by osk:
+
+  https://github.com/o5k/kurumi
+  https://kurumi.osk.sh/
+  https://osk.sh/
+
+The original program and this edition are released under the MIT license.
+See LICENSE.md. The original copyright notice of osk is preserved.
