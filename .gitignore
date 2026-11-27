@@ -11,3 +11,6 @@ kurumi.cfg.tmp
 *.zip
 /dist/
 /release-dist/
+
+# A local copy of the program next to the source (the official build is on the Releases page)
+/Kurumi.exe
